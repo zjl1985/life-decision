@@ -51,7 +51,7 @@
   "intro": "本节收的是「看起来便宜又有效」的东西。翻开原始研究之后，它们的好处接近零、等于零，有的还是负的。",
   "file": "06-反面清单.md",
   "url": "https://github.com/eternity4719/HowToLiveBetter/blob/main/book/06-%E5%8F%8D%E9%9D%A2%E6%B8%85%E5%8D%95.md",
-  "count": 35
+  "count": 37
  },
  {
   "chapter": 7,
@@ -304,5 +304,14 @@
   "file": "34-家里的常备药别吃出事.md",
   "url": "https://github.com/eternity4719/HowToLiveBetter/blob/main/book/34-%E5%AE%B6%E9%87%8C%E7%9A%84%E5%B8%B8%E5%A4%87%E8%8D%AF%E5%88%AB%E5%90%83%E5%87%BA%E4%BA%8B.md",
   "count": 14
+ },
+ {
+  "chapter": 35,
+  "title": "大灾难：准备到什么程度划算",
+  "shortTitle": "大灾难",
+  "intro": "暴雨内涝、山洪、热浪、大停电、地震、海啸、空难、核事故，碰上的机会都不大，碰上了却可能要命。这一节算的是：为这类事提前做准备，做到什么程度划算。",
+  "file": "35-大灾难.md",
+  "url": "https://github.com/eternity4719/HowToLiveBetter/blob/main/book/35-%E5%A4%A7%E7%81%BE%E9%9A%BE.md",
+  "count": 9
  }
 ]
